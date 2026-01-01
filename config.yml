@@ -1,0 +1,56 @@
+version: 2.1.1
+base_install: true
+
+
+# CONFIGURATION
+# Configure defaults for the tools you use and how Agent OS should compile commands for your projects.
+
+
+# ================================================
+# Do you use Codex?
+# Set to true to install commands in your project's .codex/commands/agent-os/ folder
+#
+# Override this default when running project-install.sh by using the flag --codex-commands=true/false
+# ================================================
+codex_commands: true
+
+
+# ================================================
+# Do you use other coding tools (Cursor, Windsurf, etc.)?
+# Set to true to install commands in your project's agent-os/commands/ folder
+#
+# Override this default when running project-install.sh by using the flag --agent-os-commands true/false
+# ================================================
+agent_os_commands: false
+
+
+# ================================================
+# Do you want Codex to use subagents?
+# Set to true to install agents in .codex/agents/agent-os/ and have commands delegate to them
+# Requires codex_commands: true
+#
+# Override this default when running project-install.sh by using the flag --use-codex-subagents true/false
+# ================================================
+use_codex_subagents: true
+
+
+# ================================================
+# Should standards be provided to Codex as Skills?
+# Set to true to use Codex's Skills feature for reading standards
+# Set to false to inject standards as file references in command prompts
+# Requires codex_commands: true (automatically treated as false if codex_commands is false)
+#
+# Override this default when running project-install.sh by using the flag --standards-as-codex-skills true/false
+# ================================================
+standards_as_codex_skills: true
+
+
+# ================================================
+# PROFILE
+#
+# Use this profile by default.
+#
+# Override this default when running project-install.sh by using the flag --profile [profile-name]
+# ================================================
+
+profile: theo.dev
